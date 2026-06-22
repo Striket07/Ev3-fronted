@@ -6,7 +6,7 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 
 In the project directory, you can run:
 
-"npm install" primero, ya que para ahorar espacio se elimino la carpeta node_modules y luego el "npm start"
+"npm install" primero, ya que para ahorrar espacio se elimino la carpeta node_modules y luego el "npm start"
 
 ### `npm start`
 
